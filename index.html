@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satvik Srivastava - Filmmaker Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">SATVIK SRIVASTAVA</div>
+      <div class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <video class="hero-bg" autoplay muted loop playsinline>
+        <source
+          src="https://assets.mixkit.co/videos/preview/mixkit-aerial-shot-of-a-modern-city-with-skyscrapers-41567-large.mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="hero-content">
+        <h1>SATVIK <span class="highlight">SRIVASTAVA</span></h1>
+        <p class="tagline">Cinematic Storyteller & Visual Artist</p>
+        <p class="hero-description">
+          Crafting compelling narratives through film, motion, and emotion.
+        </p>
+        <a href="#work" class="btn" id="viewWorkBtn">View My Work</a>
+      </div>
+      <div class="scroll-down">
+        <a href="#about" class="scroll-link">
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I'm a passionate filmmaker dedicated to creating cinematic
+              experiences that resonate emotionally. With a keen eye for visual
+              storytelling, I transform ideas into compelling narratives.
+            </p>
+            <p>
+              My approach combines technical expertise with artistic vision,
+              focusing on light, composition, and movement to create immersive
+              stories.
+            </p>
+            <div class="skills">
+              <span class="skill-tag" data-filter="cinematography"
+                >Cinematography</span
+              >
+              <span class="skill-tag" data-filter="video-editing"
+                >Video Editing</span
+              >
+              <span class="skill-tag" data-filter="color-grading"
+                >Color Grading</span
+              >
+              <span class="skill-tag" data-filter="storytelling"
+                >Storytelling</span
+              >
+              <span class="skill-tag" data-filter="directing">Directing</span>
+              <span class="skill-tag" data-filter="vfx">VFX Artist</span>
+              <span class="skill-tag" data-filter="short-films"
+                >Short Film Maker</span
+              >
+              <span class="skill-tag" data-filter="cgi">CGI Artist</span>
+              <span class="skill-tag" data-filter="motion-graphics"
+                >Motion Graphic Artist</span
+              >
+              <span class="skill-tag" data-filter="sound-design"
+                >Sound Design</span
+              >
+            </div>
+            <div class="stats">
+              <div class="stat-item">
+                <span class="stat-number">20+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Dedication</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <div class="image-frame">
+              <img src="images/satvik.jpeg" alt="Satvik Srivastava" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+      <div class="container">
+        <h2 class="section-title">My <span class="highlight">Work</span></h2>
+        <p class="section-subtitle">A selection of my recent projects</p>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="cinematography">
+            Cinematography
+          </button>
+          <button class="filter-btn" data-filter="video-editing">
+            Video Editing
+          </button>
+          <button class="filter-btn" data-filter="color-grading">
+            Color Grading
+          </button>
+
+          <button class="filter-btn" data-filter="vfx">VFX Artist</button>
+
+          <button class="filter-btn" data-filter="cgi">CGI Artist</button>
+          <button class="filter-btn" data-filter="motion-graphics">
+            Motion Graphics
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Cinematography Projects -->
+          <div class="project-card" data-category="cinematography">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=800&h=450&fit=crop"
+                alt="Cinematic Visuals"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Editing -->
+          <div class="project-card" data-category="video-editing">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800&h=450&fit=crop"
+                alt="Editing Workflow"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Color Grading -->
+          <div class="project-card" data-category="color-grading">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?w=800&h=450&fit=crop"
+                alt="Color Grading"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VFX -->
+          <div class="project-card" data-category="vfx">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=450&fit=crop"
+                alt="VFX Project"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CGI -->
+          <div class="project-card" data-category="cgi">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=450&fit=crop"
+                alt="CGI Project"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Motion Graphics -->
+          <div class="project-card" data-category="motion-graphics">
+            <div class="project-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=800&h=450&fit=crop"
+                alt="Motion Graphics"
+              />
+              <div class="project-overlay">
+                <div class="play-btn">
+                  <i class="fas fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showreel">
+      <div class="container">
+        <h2 class="section-title">
+          Showreel <span class="highlight">2024</span>
+        </h2>
+        <p class="section-subtitle">A curated collection of my best work</p>
+
+        <div class="showreel-container">
+          <a
+            href="https://www.youtube.com/shorts/HevBv-ePziU"
+            target="_blank"
+            class="showreel-link"
+          >
+            <div class="showreel-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=1200&h=600&fit=crop"
+                alt="Showreel 2024"
+                class="showreel-image"
+              />
+              <div class="showreel-overlay">
+                <div class="play-button-large">
+                  <i class="fas fa-play"></i>
+                </div>
+                <div class="showreel-text">
+                  <h3>2024 Showreel</h3>
+                  <p>Click to watch</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">
+          Let's <span class="highlight">Connect</span>
+        </h2>
+        <p class="section-subtitle">
+          Ready to bring your vision to life? Let's collaborate.
+        </p>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h4>Email</h4>
+              <a href="mailto:srivastavasatvik81@gmail.com" class="contact-link"
+                >srivastavasatvik81@gmail.com</a
+              >
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <h4>Instagram</h4>
+              <a
+                href="https://www.instagram.com/satviksrivastava12/"
+                target="_blank"
+                class="contact-link"
+                >@satviksrivastava12</a
+              >
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-youtube"></i>
+              </div>
+              <h4>YouTube</h4>
+              <a
+                href="https://youtube.com/@satviksrivastava12?si=NOP7Kpz2bWLbu6Az"
+                target="_blank"
+                class="contact-link"
+                >Satvik Srivastava</a
+              >
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <h4>LinkedIn</h4>
+              <a
+                href="https://www.linkedin.com/in/s-s-f-production-1323a634a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                target="_blank"
+                class="contact-link"
+                >Connect with me</a
+              >
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <h3>Send a Message</h3>
+            <form class="contact-form">
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" required />
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Project Type" />
+              </div>
+              <div class="form-group">
+                <textarea
+                  placeholder="Tell me about your project..."
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn">
+                Send Message <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">SATVIK SRIVASTAVA</div>
+          <p class="footer-tagline">Cinematic Storyteller</p>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/satviksrivastava12/"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://youtube.com/@satviksrivastava12?si=NOP7Kpz2bWLbu6Az"
+              target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/s-s-f-production-1323a634a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="mailto:srivastavasatvik81@gmail.com"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+          <p class="copyright">
+            © 2024 Satvik Srivastava. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // YouTube video URL
+      const youtubeVideoUrl = "https://www.youtube.com/watch?v=Bkt5WPi0TgE";
+
+      // Function to open YouTube video
+      function openYoutubeVideo() {
+        window.open(youtubeVideoUrl, "_blank");
+      }
+
+      // Skill tag filtering functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        // Get all skill tags and filter buttons
+        const skillTags = document.querySelectorAll(".skill-tag");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+
+        // Add click event to skill tags
+        skillTags.forEach((tag) => {
+          tag.addEventListener("click", function () {
+            const filterValue = this.dataset.filter;
+
+            // Remove active class from all filter buttons
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+
+            // Find and activate the corresponding filter button
+            filterButtons.forEach((btn) => {
+              if (btn.dataset.filter === filterValue) {
+                btn.classList.add("active");
+                // Trigger the filter
+                filterProjects(filterValue);
+              }
+            });
+
+            // Smooth scroll to work section
+            document.getElementById("work").scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          });
+
+          // Add cursor pointer style
+          tag.style.cursor = "pointer";
+        });
+
+        // Filter projects function
+        function filterProjects(filterValue) {
+          const projects = document.querySelectorAll(".project-card");
+
+          if (filterValue === "all") {
+            projects.forEach((project) => {
+              project.style.display = "block";
+              setTimeout(() => {
+                project.style.opacity = "1";
+                project.style.transform = "translateY(0)";
+              }, 50);
+            });
+          } else {
+            projects.forEach((project) => {
+              if (project.dataset.category === filterValue) {
+                project.style.display = "block";
+                setTimeout(() => {
+                  project.style.opacity = "1";
+                  project.style.transform = "translateY(0)";
+                }, 50);
+              } else {
+                project.style.opacity = "0";
+                project.style.transform = "translateY(20px)";
+                setTimeout(() => {
+                  project.style.display = "none";
+                }, 300);
+              }
+            });
+          }
+        }
+
+        // Existing filter button functionality
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const filterValue = this.dataset.filter;
+
+            // Remove active class from all buttons
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+
+            // Add active class to clicked button
+            this.classList.add("active");
+
+            // Filter projects
+            filterProjects(filterValue);
+          });
+        });
+
+        // Make "View My Work" button open YouTube video
+        const viewWorkBtn = document.getElementById("viewWorkBtn");
+        if (viewWorkBtn) {
+          viewWorkBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+            openYoutubeVideo();
+          });
+        }
+
+        // Make all project cards open YouTube video
+        const projectCards = document.querySelectorAll(".project-card");
+        projectCards.forEach((card) => {
+          card.addEventListener("click", function (e) {
+            // Only open if not clicking on the button
+            if (!e.target.closest(".watch-video-btn")) {
+              openYoutubeVideo();
+            }
+          });
+          card.style.cursor = "pointer";
+        });
+
+        // Make all watch video buttons open YouTube video
+        const watchButtons = document.querySelectorAll(".watch-video-btn");
+        watchButtons.forEach((button) => {
+          button.addEventListener("click", function (e) {
+            e.stopPropagation(); // Prevent card click
+            openYoutubeVideo();
+          });
+        });
+
+        // Make play buttons in project overlays open YouTube video
+        const playButtons = document.querySelectorAll(".play-btn");
+        playButtons.forEach((button) => {
+          button.addEventListener("click", function (e) {
+            e.stopPropagation(); // Prevent card click
+            openYoutubeVideo();
+          });
+        });
+
+        // Make skill tags in about section also open YouTube video
+        const skillTagsAbout = document.querySelectorAll(".skills .skill-tag");
+        skillTagsAbout.forEach((tag) => {
+          tag.addEventListener("click", function (e) {
+            openYoutubeVideo();
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
